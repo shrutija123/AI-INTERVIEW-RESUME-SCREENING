@@ -1,0 +1,19 @@
+
+
+Tech Stack:
+1. Backend Django => (Python Web Framework) => api
+2. Frontend Vuejs => (Advance Javascript Framework) => web_32
+3. Database => SQLlite3
+
+
+webapp => Database <= Backend => API + Frontend
+
+
+Backend:
+1. database connectivity
+2. frontend with backend connectivity (vice-versa)
+3. main-logic => ocr => opencv with pytessetract
+
+
+Frontend:
+1. html, css, javascript
